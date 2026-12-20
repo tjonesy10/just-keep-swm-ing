@@ -1,0 +1,12 @@
+cwm_v0   | comp_mae=2.997 prod_r2=-0.012 down_r2=-0.029 wip_r2=-0.077 | chosen={'pm_threshold': 6, 'buf_cap': 2} regret=17.83
+  Change: Naive constant-mean baseline (ignores policy, shift, changeover, wear).
+cwm_v1   | comp_mae=2.175 prod_r2=-0.009 down_r2=-0.029 wip_r2=+0.886 | chosen={'pm_threshold': 6, 'buf_cap': 8} regret=21.99
+  Change: Added buf_cap/WIP scaling, shift & changeover effects; still ignored PM/wear -> confounded buf_cap with PM.
+cwm_v2   | comp_mae=2.013 prod_r2=+0.134 down_r2=+0.132 wip_r2=+0.886 | chosen={'pm_threshold': 14, 'buf_cap': 6} regret=2.31
+  Change: Added wear-sensor evolution + planned PM (1/pm) and convex breakdown hazard -> regret fell 21.99 -> 2.31.
+cwm_v3   | comp_mae=1.957 prod_r2=+0.143 down_r2=+0.193 wip_r2=+0.886 | chosen={'pm_threshold': 14, 'buf_cap': 6} regret=2.31
+  Change: Separated planned PM vs breakdown throughput penalties, per-product changeovers, per-machine sensors, 1/(bc+1) blocking.
+cwm_v4   | comp_mae=1.959 prod_r2=+0.142 down_r2=+0.194 wip_r2=+0.886 | chosen={'pm_threshold': 14, 'buf_cap': 6} regret=2.31
+  Change: Propagated calibrated expected down_i in rollouts + online drift detection.
+cwm_v5   | comp_mae=1.966 prod_r2=+0.144 down_r2=+0.179 wip_r2=+0.886 | chosen={'pm_threshold': 10, 'buf_cap': 6} regret=2.22
+  Change: Replaced hardcoded 's >= pm - 6' step with scale-free 'mean(s/pm)' + 1/pm^2 after Regime B sensor-drift diagnostic.
