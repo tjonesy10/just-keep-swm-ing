@@ -1,0 +1,439 @@
+{
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "part1_heldout": [
+  {
+   "seed": 0,
+   "train_transitions": 200,
+   "train_unique_state_action": 103,
+   "heldout_unseen": 72,
+   "heldout_unseen_with_change": 39,
+   "swm_train": 1.0,
+   "swm_heldout": 1.0,
+   "lookup_heldout": 0.458,
+   "heldout_other_start": 217,
+   "swm_heldout_other_start": 1.0,
+   "lookup_heldout_other_start": 0.544,
+   "swm_heldout_per_action": {
+    "arrive": 1.0,
+    "complete": 1.0,
+    "repair": 1.0,
+    "ship": 1.0,
+    "start": 1.0
+   }
+  },
+  {
+   "seed": 1,
+   "train_transitions": 200,
+   "train_unique_state_action": 156,
+   "heldout_unseen": 66,
+   "heldout_unseen_with_change": 31,
+   "swm_train": 1.0,
+   "swm_heldout": 1.0,
+   "lookup_heldout": 0.53,
+   "heldout_other_start": 210,
+   "swm_heldout_other_start": 1.0,
+   "lookup_heldout_other_start": 0.548,
+   "swm_heldout_per_action": {
+    "arrive": 1.0,
+    "complete": 1.0,
+    "repair": 1.0,
+    "ship": 1.0,
+    "start": 1.0
+   }
+  },
+  {
+   "seed": 2,
+   "train_transitions": 200,
+   "train_unique_state_action": 150,
+   "heldout_unseen": 82,
+   "heldout_unseen_with_change": 47,
+   "swm_train": 1.0,
+   "swm_heldout": 1.0,
+   "lookup_heldout": 0.427,
+   "heldout_other_start": 209,
+   "swm_heldout_other_start": 1.0,
+   "lookup_heldout_other_start": 0.579,
+   "swm_heldout_per_action": {
+    "arrive": 1.0,
+    "complete": 1.0,
+    "repair": 1.0,
+    "ship": 1.0,
+    "start": 1.0
+   }
+  },
+  {
+   "seed": 3,
+   "train_transitions": 200,
+   "train_unique_state_action": 127,
+   "heldout_unseen": 79,
+   "heldout_unseen_with_change": 43,
+   "swm_train": 1.0,
+   "swm_heldout": 0.975,
+   "lookup_heldout": 0.456,
+   "heldout_other_start": 223,
+   "swm_heldout_other_start": 0.996,
+   "lookup_heldout_other_start": 0.489,
+   "swm_heldout_per_action": {
+    "arrive": 1.0,
+    "complete": 0.889,
+    "repair": 1.0,
+    "ship": 1.0,
+    "start": 1.0
+   }
+  },
+  {
+   "seed": 4,
+   "train_transitions": 200,
+   "train_unique_state_action": 137,
+   "heldout_unseen": 79,
+   "heldout_unseen_with_change": 33,
+   "swm_train": 1.0,
+   "swm_heldout": 1.0,
+   "lookup_heldout": 0.582,
+   "heldout_other_start": 241,
+   "swm_heldout_other_start": 0.996,
+   "lookup_heldout_other_start": 0.436,
+   "swm_heldout_per_action": {
+    "arrive": 1.0,
+    "complete": 1.0,
+    "repair": 1.0,
+    "ship": 1.0,
+    "start": 1.0
+   }
+  }
+ ],
+ "part2_continual": [
+  {
+   "seed": 0,
+   "test_B_before_change_model": 0.902,
+   "stream_B_steps": 150,
+   "prediction_failures_in_stream": 2,
+   "first_failure_at_step": 37,
+   "updates": 2,
+   "test_B_after_updates": 1.0,
+   "test_A_after_updates_forgetting_check": 0.967,
+   "contradictions_detected": 0,
+   "transitions_retired": 31,
+   "naive_no_change_detection_stream_failures": 10,
+   "naive_no_change_detection_test_B_after": 0.906
+  },
+  {
+   "seed": 1,
+   "test_B_before_change_model": 0.906,
+   "stream_B_steps": 150,
+   "prediction_failures_in_stream": 5,
+   "first_failure_at_step": 8,
+   "updates": 5,
+   "test_B_after_updates": 1.0,
+   "test_A_after_updates_forgetting_check": 0.936,
+   "contradictions_detected": 0,
+   "transitions_retired": 52,
+   "naive_no_change_detection_stream_failures": 11,
+   "naive_no_change_detection_test_B_after": 0.91
+  },
+  {
+   "seed": 2,
+   "test_B_before_change_model": 0.897,
+   "stream_B_steps": 150,
+   "prediction_failures_in_stream": 2,
+   "first_failure_at_step": 14,
+   "updates": 2,
+   "test_B_after_updates": 0.997,
+   "test_A_after_updates_forgetting_check": 0.968,
+   "contradictions_detected": 0,
+   "transitions_retired": 49,
+   "naive_no_change_detection_stream_failures": 12,
+   "naive_no_change_detection_test_B_after": 0.9
+  },
+  {
+   "seed": 3,
+   "test_B_before_change_model": 0.901,
+   "stream_B_steps": 150,
+   "prediction_failures_in_stream": 3,
+   "first_failure_at_step": 14,
+   "updates": 3,
+   "test_B_after_updates": 1.0,
+   "test_A_after_updates_forgetting_check": 0.926,
+   "contradictions_detected": 1,
+   "transitions_retired": 51,
+   "naive_no_change_detection_stream_failures": 12,
+   "naive_no_change_detection_test_B_after": 0.915
+  },
+  {
+   "seed": 4,
+   "test_B_before_change_model": 0.895,
+   "stream_B_steps": 150,
+   "prediction_failures_in_stream": 4,
+   "first_failure_at_step": 1,
+   "updates": 4,
+   "test_B_after_updates": 1.0,
+   "test_A_after_updates_forgetting_check": 0.963,
+   "contradictions_detected": 1,
+   "transitions_retired": 37,
+   "naive_no_change_detection_stream_failures": 15,
+   "naive_no_change_detection_test_B_after": 0.909
+  }
+ ],
+ "part3_learning_curve": [
+  {
+   "train_steps": 10,
+   "swm_heldout_mean": 0.614,
+   "lookup_heldout_mean": 0.525
+  },
+  {
+   "train_steps": 20,
+   "swm_heldout_mean": 0.725,
+   "lookup_heldout_mean": 0.525
+  },
+  {
+   "train_steps": 40,
+   "swm_heldout_mean": 0.853,
+   "lookup_heldout_mean": 0.525
+  },
+  {
+   "train_steps": 80,
+   "swm_heldout_mean": 0.99,
+   "lookup_heldout_mean": 0.525
+  },
+  {
+   "train_steps": 160,
+   "swm_heldout_mean": 0.996,
+   "lookup_heldout_mean": 0.525
+  },
+  {
+   "train_steps": 320,
+   "swm_heldout_mean": 0.996,
+   "lookup_heldout_mean": 0.528
+  }
+ ],
+ "part4_unseen_corner_case": {
+  "seed": 3,
+  "heldout": 79,
+  "misses_before": 2,
+  "missed_transitions": [
+   {
+    "state": {
+     "machine": "running",
+     "queue": 1,
+     "finished": 3,
+     "wear": 1,
+     "shipped": 19
+    },
+    "action": "complete",
+    "true_next": {
+     "machine": "idle",
+     "queue": 1,
+     "finished": 3,
+     "wear": 2,
+     "shipped": 19
+    }
+   },
+   {
+    "state": {
+     "machine": "running",
+     "queue": 0,
+     "finished": 3,
+     "wear": 2,
+     "shipped": 19
+    },
+    "action": "complete",
+    "true_next": {
+     "machine": "down",
+     "queue": 0,
+     "finished": 3,
+     "wear": 3,
+     "shipped": 19
+    }
+   }
+  ],
+  "finished_rule_before": "if machine == 'running': finished += 1\n    otherwise: finished unchanged",
+  "finished_rule_after_learning_from_misses": "if machine == 'running' and finished <= 2: finished += 1\n    otherwise: finished unchanged",
+  "heldout_accuracy_after": 1.0
+ },
+ "part5_rollouts": [
+  {
+   "seed": 0,
+   "one_step_all_reachable_A_before": 0.978,
+   "reachable_state_action_pairs_A": 21800,
+   "rollout5_regime_A_before": 0.925,
+   "one_step_all_reachable_B_after_updates": 0.98,
+   "rollout5_regime_B_after_updates": 0.95
+  },
+  {
+   "seed": 1,
+   "one_step_all_reachable_A_before": 0.979,
+   "reachable_state_action_pairs_A": 21800,
+   "rollout5_regime_A_before": 0.93,
+   "one_step_all_reachable_B_after_updates": 0.98,
+   "rollout5_regime_B_after_updates": 0.94
+  },
+  {
+   "seed": 2,
+   "one_step_all_reachable_A_before": 0.978,
+   "reachable_state_action_pairs_A": 21800,
+   "rollout5_regime_A_before": 0.96,
+   "one_step_all_reachable_B_after_updates": 0.98,
+   "rollout5_regime_B_after_updates": 0.91
+  },
+  {
+   "seed": 3,
+   "one_step_all_reachable_A_before": 0.957,
+   "reachable_state_action_pairs_A": 21800,
+   "rollout5_regime_A_before": 0.895,
+   "one_step_all_reachable_B_after_updates": 0.96,
+   "rollout5_regime_B_after_updates": 0.895
+  },
+  {
+   "seed": 4,
+   "one_step_all_reachable_A_before": 0.957,
+   "reachable_state_action_pairs_A": 21800,
+   "rollout5_regime_A_before": 0.88,
+   "one_step_all_reachable_B_after_updates": 0.98,
+   "rollout5_regime_B_after_updates": 0.975
+  }
+ ],
+ "part2_seed0_recovery_curve": [
+  {
+   "step": 10,
+   "test_B": 0.902
+  },
+  {
+   "step": 20,
+   "test_B": 0.902
+  },
+  {
+   "step": 30,
+   "test_B": 0.902
+  },
+  {
+   "step": 40,
+   "test_B": 0.951
+  },
+  {
+   "step": 50,
+   "test_B": 1.0
+  },
+  {
+   "step": 60,
+   "test_B": 1.0
+  },
+  {
+   "step": 70,
+   "test_B": 1.0
+  },
+  {
+   "step": 80,
+   "test_B": 1.0
+  },
+  {
+   "step": 90,
+   "test_B": 1.0
+  },
+  {
+   "step": 100,
+   "test_B": 1.0
+  },
+  {
+   "step": 110,
+   "test_B": 1.0
+  },
+  {
+   "step": 120,
+   "test_B": 1.0
+  },
+  {
+   "step": 130,
+   "test_B": 1.0
+  },
+  {
+   "step": 140,
+   "test_B": 1.0
+  },
+  {
+   "step": 150,
+   "test_B": 1.0
+  }
+ ]
+}
+
+=== learned model, regime A (seed 0) ===
+action arrive:
+  queue:
+    if queue <= 2: queue += 1
+    otherwise: queue unchanged
+action complete:
+  machine:
+    if machine != 'idle' and wear == 2: machine = 'down'
+    if machine != 'idle' and wear <= 1: machine = 'idle'
+    otherwise: machine unchanged
+  finished:
+    if machine == 'running': finished += 1
+    otherwise: finished unchanged
+  wear:
+    if machine == 'running': wear += 1
+    otherwise: wear unchanged
+action repair:
+  machine:
+    if machine == 'down': machine = 'idle'
+    otherwise: machine unchanged
+  wear:
+    if machine == 'down': wear -= 3
+    otherwise: wear unchanged
+action ship:
+  finished:
+    if finished != 0: finished -= 1
+    otherwise: finished unchanged
+  shipped:
+    if finished != 0: shipped += 1
+    otherwise: shipped unchanged
+action start:
+  machine:
+    if machine == 'idle' and queue != 0: machine = 'running'
+    otherwise: machine unchanged
+  queue:
+    if machine == 'idle' and queue != 0: queue -= 1
+    otherwise: queue unchanged
+
+=== learned model after the change and updates (seed 0) ===
+action arrive:
+  queue:
+    if queue <= 2: queue += 1
+    otherwise: queue unchanged
+action complete:
+  machine:
+    if machine == 'running' and wear != 0: machine = 'down'
+    if machine != 'idle' and wear == 0: machine = 'idle'
+    otherwise: machine unchanged
+  finished:
+    if machine == 'running': finished += 1
+    otherwise: finished unchanged
+  wear:
+    if machine == 'running': wear += 1
+    otherwise: wear unchanged
+action repair:
+  machine:
+    if machine == 'down': machine = 'idle'
+    otherwise: machine unchanged
+  wear:
+    if machine == 'down': wear = 0
+    otherwise: wear unchanged
+action ship:
+  finished:
+    if finished != 0: finished -= 1
+    otherwise: finished unchanged
+  shipped:
+    if finished != 0: shipped += 1
+    otherwise: shipped unchanged
+action start:
+  machine:
+    if machine == 'idle' and queue != 0: machine = 'running'
+    otherwise: machine unchanged
+  queue:
+    if machine == 'idle' and queue != 0: queue -= 1
+    otherwise: queue unchanged

@@ -1,0 +1,36 @@
+action arrive:
+  queue:
+    if queue <= 2: queue += 1
+    otherwise: queue unchanged
+action complete:
+  machine:
+    if machine == 'running' and wear != 0: machine = 'down'
+    if machine != 'idle' and wear == 0: machine = 'idle'
+    otherwise: machine unchanged
+  finished:
+    if machine == 'running': finished += 1
+    otherwise: finished unchanged
+  wear:
+    if machine == 'running': wear += 1
+    otherwise: wear unchanged
+action repair:
+  machine:
+    if machine == 'down': machine = 'idle'
+    otherwise: machine unchanged
+  wear:
+    if machine == 'down': wear = 0
+    otherwise: wear unchanged
+action ship:
+  finished:
+    if finished != 0: finished -= 1
+    otherwise: finished unchanged
+  shipped:
+    if finished != 0: shipped += 1
+    otherwise: shipped unchanged
+action start:
+  machine:
+    if machine == 'idle' and queue != 0: machine = 'running'
+    otherwise: machine unchanged
+  queue:
+    if machine == 'idle' and queue != 0: queue -= 1
+    otherwise: queue unchanged
