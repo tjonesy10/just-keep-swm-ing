@@ -2,6 +2,10 @@
 
 Written Dec 19, 2026, in answer to: "Can you figure out how to create Symbolic world models?" (https://neocognition.io/blog/continual-learning-is-world-modeling)
 
+## v2 production line benchmark
+
+A follow-up lives in [`v2/`](v2/). It tests whether a symbolic world model can choose operating policies on a stochastic 4-machine SimPy line, adapt after hidden plant changes, and beat standard ML and rule baselines when the true simulator scores the chosen policy. See [`v2/README.md`](v2/README.md) for the setup, decision-regret results, and caveats.
+
 ## 1. What the NeoCognition post means by a symbolic world model
 
 The post, "Continual learning is world modeling" (NeoCognition Team, December 2026), argues that learning a job means building a model of that job. Its definition:
